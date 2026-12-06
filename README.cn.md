@@ -47,12 +47,12 @@ x install cyme
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 3 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-06 | 0 | 3 | 0 | 0 | 0 | 24 |
-| 90d | 2026-09-06 | 1 | 3 | 0 | 0 | 0 | 25 |
-| last180d | 2026-06-08 | 2 | 11 | 1 | 1 | 1 | 43 |
-| 360d | 2025-12-10 | 7 | 30 | 1 | 5 | 1 | 141 |
-| last720d | 2024-12-15 | 18 | 51 | 1 | 18 | 1 | 335 |
+| 30d | 2026-11-06 | 0 | 3 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 3 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 3 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-09 | 2 | 10 | 1 | 0 | 1 | 0 |
+| 360d | 2025-12-11 | 7 | 30 | 1 | 5 | 1 | 0 |
+| last720d | 2024-12-16 | 18 | 51 | 1 | 18 | 1 | 335 |
 
 ## Release 资产
 
@@ -65,6 +65,21 @@ x install cyme
 | [cyme-v3.0.2-x86_64-pc-windows-gnu.zip](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-x86_64-pc-windows-gnu.zip) | 2.8 MiB | `native/win/x64` |
 | [cyme-v3.0.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-x86_64-unknown-linux-gnu.tar.gz) | 3.0 MiB | `native/linux/x64/glibc` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/cyme) 上共有 **56** 个发行版报告此项目。**33** 个 ✅ 已是最新上游版本，**16** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.0.2` | ✅ latest |
+| Debian 14 | `3.0.2` | ✅ latest |
+| Debian 13 | `2.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.2.11` | ⚠️ outdated |
+| Arch | `3.0.2` | ✅ latest |
+| Homebrew | `3.0.2` | ✅ latest |
+| Nix unstable | `3.0.2` | ✅ latest |
+| Alpine edge | `3.0.2` | ✅ latest |
+
 ## 改进这些数据
 
 cyme 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `cyme` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -74,4 +89,4 @@ cyme 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:53:09Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:14:49Z._
