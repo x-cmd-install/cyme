@@ -31,39 +31,39 @@ Total: **40,969** lines of code across **57** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v3.0.2` (2026-09-11)
-- **Last commit**: 2026-12-01
+- **Latest**: `v3.1.0` (2026-12-11)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 1,234 · **Forks**: 34 · **Open issues**: 47 · **Contributors**: 16
+- **Stars**: 1,234 · **Forks**: 35 · **Open issues**: 47 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 77 · **Open PRs**: 1 · **Closed issues**: 46 · **Open issues**: 1 · **Commits**: 801
+- **Releases**: 58 · **Merged PRs**: 77 · **Open PRs**: 1 · **Closed issues**: 46 · **Open issues**: 1 · **Commits**: 802
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 2 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-11 | 0 | 3 | 0 | 0 | 0 | 24 |
-| 90d | 2026-09-11 | 1 | 3 | 0 | 0 | 0 | 24 |
-| last180d | 2026-06-13 | 1 | 10 | 1 | 0 | 1 | 39 |
-| 360d | 2025-12-15 | 7 | 30 | 1 | 5 | 1 | 141 |
-| last720d | 2024-12-20 | 18 | 51 | 1 | 18 | 1 | 335 |
+| 30d | 2026-11-11 | 1 | 2 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-12 | 1 | 3 | 0 | 0 | 0 | 25 |
+| 90d | 2026-09-12 | 1 | 3 | 0 | 0 | 0 | 25 |
+| last180d | 2026-06-14 | 2 | 10 | 1 | 0 | 1 | 40 |
+| 360d | 2025-12-16 | 8 | 30 | 1 | 5 | 1 | 142 |
+| last720d | 2024-12-21 | 19 | 51 | 1 | 18 | 1 | 336 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [cyme-3.0.2-1-amd64.deb](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-3.0.2-1-amd64.deb) | 2.1 MiB | `other` |
-| [cyme-3.0.2-1-arm64.deb](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-3.0.2-1-arm64.deb) | 2.0 MiB | `other` |
-| [cyme-v3.0.2-aarch64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-aarch64-unknown-linux-gnu.tar.gz) | 3.0 MiB | `native/linux/arm64/glibc` |
-| [cyme-v3.0.2-universal-apple-darwin.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-universal-apple-darwin.tar.gz) | 5.7 MiB | `native/darwin/x64` |
-| [cyme-v3.0.2-x86_64-pc-windows-gnu.zip](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-x86_64-pc-windows-gnu.zip) | 2.8 MiB | `native/win/x64` |
-| [cyme-v3.0.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-x86_64-unknown-linux-gnu.tar.gz) | 3.0 MiB | `native/linux/x64/glibc` |
+| [cyme-3.1.0-1-amd64.deb](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-3.1.0-1-amd64.deb) | 2.2 MiB | `other` |
+| [cyme-3.1.0-1-arm64.deb](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-3.1.0-1-arm64.deb) | 2.0 MiB | `other` |
+| [cyme-v3.1.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-aarch64-unknown-linux-gnu.tar.gz) | 3.1 MiB | `native/linux/arm64/glibc` |
+| [cyme-v3.1.0-universal-apple-darwin.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-universal-apple-darwin.tar.gz) | 5.8 MiB | `native/darwin/x64` |
+| [cyme-v3.1.0-x86_64-pc-windows-gnu.zip](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-pc-windows-gnu.zip) | 2.8 MiB | `native/win/x64` |
+| [cyme-v3.1.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-unknown-linux-gnu.tar.gz) | 3.1 MiB | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for cyme lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:36:35Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:53:36Z._

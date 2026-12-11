@@ -31,39 +31,39 @@ x install cyme
 
 ## 发布
 
-- **最新版本**: `v3.0.2` (2026-09-11)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v3.1.0` (2026-12-11)
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 1,234 · **Fork**: 34 · **开放 issue**: 47 · **贡献者**: 16
+- **Star**: 1,234 · **Fork**: 35 · **开放 issue**: 47 · **贡献者**: 16
 
 ## 累计统计
 
-- **发布数**: 57 · **已合并 PR**: 77 · **开放 PR**: 1 · **已关闭 issue**: 46 · **开放 issue**: 1 · **提交数**: 801
+- **发布数**: 58 · **已合并 PR**: 77 · **开放 PR**: 1 · **已关闭 issue**: 46 · **开放 issue**: 1 · **提交数**: 802
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 2 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-11 | 0 | 3 | 0 | 0 | 0 | 24 |
-| 90d | 2026-09-11 | 1 | 3 | 0 | 0 | 0 | 24 |
-| last180d | 2026-06-13 | 1 | 10 | 1 | 0 | 1 | 39 |
-| 360d | 2025-12-15 | 7 | 30 | 1 | 5 | 1 | 141 |
-| last720d | 2024-12-20 | 18 | 51 | 1 | 18 | 1 | 335 |
+| 30d | 2026-11-11 | 1 | 2 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-12 | 1 | 3 | 0 | 0 | 0 | 25 |
+| 90d | 2026-09-12 | 1 | 3 | 0 | 0 | 0 | 25 |
+| last180d | 2026-06-14 | 2 | 10 | 1 | 0 | 1 | 40 |
+| 360d | 2025-12-16 | 8 | 30 | 1 | 5 | 1 | 142 |
+| last720d | 2024-12-21 | 19 | 51 | 1 | 18 | 1 | 336 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [cyme-3.0.2-1-amd64.deb](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-3.0.2-1-amd64.deb) | 2.1 MiB | `other` |
-| [cyme-3.0.2-1-arm64.deb](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-3.0.2-1-arm64.deb) | 2.0 MiB | `other` |
-| [cyme-v3.0.2-aarch64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-aarch64-unknown-linux-gnu.tar.gz) | 3.0 MiB | `native/linux/arm64/glibc` |
-| [cyme-v3.0.2-universal-apple-darwin.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-universal-apple-darwin.tar.gz) | 5.7 MiB | `native/darwin/x64` |
-| [cyme-v3.0.2-x86_64-pc-windows-gnu.zip](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-x86_64-pc-windows-gnu.zip) | 2.8 MiB | `native/win/x64` |
-| [cyme-v3.0.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.0.2/cyme-v3.0.2-x86_64-unknown-linux-gnu.tar.gz) | 3.0 MiB | `native/linux/x64/glibc` |
+| [cyme-3.1.0-1-amd64.deb](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-3.1.0-1-amd64.deb) | 2.2 MiB | `other` |
+| [cyme-3.1.0-1-arm64.deb](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-3.1.0-1-arm64.deb) | 2.0 MiB | `other` |
+| [cyme-v3.1.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-aarch64-unknown-linux-gnu.tar.gz) | 3.1 MiB | `native/linux/arm64/glibc` |
+| [cyme-v3.1.0-universal-apple-darwin.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-universal-apple-darwin.tar.gz) | 5.8 MiB | `native/darwin/x64` |
+| [cyme-v3.1.0-x86_64-pc-windows-gnu.zip](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-pc-windows-gnu.zip) | 2.8 MiB | `native/win/x64` |
+| [cyme-v3.1.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-unknown-linux-gnu.tar.gz) | 3.1 MiB | `native/linux/x64/glibc` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ cyme 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T16:36:35Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:53:36Z._
