@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2928901,
       "digest": "sha256:09441b0f8bf75ac7a834caa4aa98d90e9299834b707b4f9daf98dac2235b04e9",
-      "download_count": 108,
+      "download_count": 143,
       "created_at": "2026-12-11T10:16:12Z",
       "updated_at": "2026-12-11T10:16:12Z",
       "browser_download_url": "https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-pc-windows-gnu.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3218594,
       "digest": "sha256:2454f9b61768b75f77af236dcec047941ad2c0f8469f0a60125456d6309b7494",
-      "download_count": 47,
+      "download_count": 65,
       "created_at": "2026-12-11T10:16:13Z",
       "updated_at": "2026-12-11T10:16:13Z",
       "browser_download_url": "https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-unknown-linux-gnu.tar.gz"
