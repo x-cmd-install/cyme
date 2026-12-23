@@ -41,18 +41,18 @@ Total: **40,969** lines of code across **57** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 77 · **Open PRs**: 1 · **Closed issues**: 46 · **Open issues**: 1 · **Commits**: 802
+- **Releases**: 58 · **Merged PRs**: 77 · **Open PRs**: 2 · **Closed issues**: 46 · **Open issues**: 1 · **Commits**: 802
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 1 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-23 | 1 | 3 | 0 | 0 | 0 | 10 |
-| 90d | 2026-09-23 | 1 | 3 | 0 | 0 | 0 | 25 |
-| last180d | 2026-06-25 | 2 | 10 | 1 | 0 | 1 | 39 |
-| 360d | 2025-12-27 | 8 | 29 | 1 | 5 | 1 | 138 |
-| last720d | 2025-01-01 | 19 | 51 | 1 | 16 | 1 | 333 |
+| 30d | 2026-11-23 | 1 | 1 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-24 | 1 | 3 | 1 | 0 | 0 | 10 |
+| 90d | 2026-09-24 | 1 | 3 | 1 | 0 | 0 | 25 |
+| last180d | 2026-06-26 | 2 | 10 | 2 | 0 | 1 | 39 |
+| 360d | 2025-12-28 | 8 | 29 | 2 | 5 | 1 | 138 |
+| last720d | 2025-01-02 | 19 | 51 | 2 | 15 | 1 | 333 |
 
 ## Release assets
 
@@ -65,6 +65,21 @@ Total: **40,969** lines of code across **57** files in the top 5 languages.
 | [cyme-v3.1.0-x86_64-pc-windows-gnu.zip](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-pc-windows-gnu.zip) | 2.8 MiB | `native/win/x64` |
 | [cyme-v3.1.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/tuna-f1sh/cyme/releases/download/v3.1.0/cyme-v3.1.0-x86_64-unknown-linux-gnu.tar.gz) | 3.1 MiB | `native/linux/x64/glibc` |
 
+## Distribution status
+
+Reported by **56** distros on [repology.org](https://repology.org/project/cyme). **23** are ✅ on the latest upstream release, **28** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.1.0` | ✅ latest |
+| Debian 14 | `3.1.0` | ✅ latest |
+| Debian 13 | `2.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.2.11` | ⚠️ outdated |
+| Arch | `3.1.0` | ✅ latest |
+| Homebrew | `3.1.0` | ✅ latest |
+| Nix unstable | `3.0.2` | ⚠️ outdated |
+| Alpine edge | `3.1.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for cyme lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cyme` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +89,4 @@ Install metadata for cyme lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:43:23Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:38:54Z._
