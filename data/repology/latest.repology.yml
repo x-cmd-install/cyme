@@ -1,25 +1,15 @@
-- repo: nix_stable_24_05
-  srcname: cyme
-  visiblename: cyme
-  version: 1.6.0
-  origversion: null
-  status: outdated
-  summary: A modern cross-platform lsusb
+- repo: aur
+  srcname: cyme-bin
+  binname: cyme-bin
+  visiblename: cyme-bin
+  version: 3.1.0
+  origversion: 3.1.0-1
+  status: newest
+  summary: List system USB buses and devices; a modern cross-platform lsusb
   maintainers:
-    - h7x4@nani.wtf
+    - tuna-f1sh@aur
   licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_24_11
-  srcname: cyme
-  visiblename: cyme
-  version: 1.8.4
-  origversion: null
-  status: outdated
-  summary: Modern cross-platform lsusb
-  maintainers:
-    - h7x4@nani.wtf
-  licenses:
-    - GPL-3.0-or-later
+    - GPL
 - repo: aur
   srcname: cyme-git
   binname: cyme-git
@@ -39,7 +29,7 @@
   visiblename: cyme
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: modern lsusb that attempts to maintain compatibility, but also adds new features
   maintainers:
     - omni+alpine@hack.org
@@ -52,7 +42,7 @@
   visiblename: cyme-bash-completion
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: Bash completions for cyme
   maintainers:
     - omni+alpine@hack.org
@@ -65,7 +55,7 @@
   visiblename: cyme-doc
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: modern lsusb that attempts to maintain compatibility, but also adds new features (documentation)
   maintainers:
     - omni+alpine@hack.org
@@ -78,7 +68,7 @@
   visiblename: cyme-fish-completion
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: Fish completions for cyme
   maintainers:
     - omni+alpine@hack.org
@@ -91,7 +81,7 @@
   visiblename: cyme-zsh-completion
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: Zsh completions for cyme
   maintainers:
     - omni+alpine@hack.org
@@ -104,7 +94,7 @@
   visiblename: cyme
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: modern lsusb that attempts to maintain compatibility, but also adds new features
   maintainers:
     - omni+alpine@hack.org
@@ -117,7 +107,7 @@
   visiblename: cyme-bash-completion
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: Bash completions for cyme
   maintainers:
     - omni+alpine@hack.org
@@ -130,7 +120,7 @@
   visiblename: cyme-doc
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: modern lsusb that attempts to maintain compatibility, but also adds new features (documentation)
   maintainers:
     - omni+alpine@hack.org
@@ -143,7 +133,7 @@
   visiblename: cyme-fish-completion
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: Fish completions for cyme
   maintainers:
     - omni+alpine@hack.org
@@ -156,7 +146,7 @@
   visiblename: cyme-zsh-completion
   version: 3.0.2
   origversion: 3.0.2-r0
-  status: newest
+  status: outdated
   summary: Zsh completions for cyme
   maintainers:
     - omni+alpine@hack.org
@@ -167,8 +157,8 @@
   srcname: cyme
   binname: cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2-r0
+  version: 3.1.0
+  origversion: 3.1.0-r0
   status: newest
   summary: modern lsusb that attempts to maintain compatibility, but also adds new features
   maintainers:
@@ -180,8 +170,8 @@
   srcname: cyme
   binname: cyme-bash-completion
   visiblename: cyme-bash-completion
-  version: 3.0.2
-  origversion: 3.0.2-r0
+  version: 3.1.0
+  origversion: 3.1.0-r0
   status: newest
   summary: Bash completions for cyme
   maintainers:
@@ -193,8 +183,8 @@
   srcname: cyme
   binname: cyme-doc
   visiblename: cyme-doc
-  version: 3.0.2
-  origversion: 3.0.2-r0
+  version: 3.1.0
+  origversion: 3.1.0-r0
   status: newest
   summary: modern lsusb that attempts to maintain compatibility, but also adds new features (documentation)
   maintainers:
@@ -206,8 +196,8 @@
   srcname: cyme
   binname: cyme-fish-completion
   visiblename: cyme-fish-completion
-  version: 3.0.2
-  origversion: 3.0.2-r0
+  version: 3.1.0
+  origversion: 3.1.0-r0
   status: newest
   summary: Fish completions for cyme
   maintainers:
@@ -219,8 +209,8 @@
   srcname: cyme
   binname: cyme-zsh-completion
   visiblename: cyme-zsh-completion
-  version: 3.0.2
-  origversion: 3.0.2-r0
+  version: 3.1.0
+  origversion: 3.1.0-r0
   status: newest
   summary: Zsh completions for cyme
   maintainers:
@@ -232,24 +222,12 @@
   srcname: cyme
   binname: cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2-1
+  version: 3.1.0
+  origversion: 3.1.0-1
   status: newest
   summary: List system USB buses and devices; a lib and modern cross-platform lsusb
   licenses:
     - GPL-3.0-or-later
-- repo: aur
-  srcname: cyme-bin
-  binname: cyme-bin
-  visiblename: cyme-bin
-  version: 3.0.2
-  origversion: 3.0.2-1
-  status: newest
-  summary: List system USB buses and devices; a modern cross-platform lsusb
-  maintainers:
-    - tuna-f1sh@aur
-  licenses:
-    - GPL
 - repo: debian_13
   subrepo: trixie/main
   srcname: cyme
@@ -269,8 +247,8 @@
   binnames:
     - cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2+dfsg-1
+  version: 3.1.0
+  origversion: 3.1.0+dfsg-1
   status: newest
   maintainers:
     - dr@jones.dk
@@ -282,8 +260,21 @@
   binnames:
     - cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2+dfsg-1
+  version: 3.1.0
+  origversion: 3.1.0+dfsg-1
+  status: newest
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: cyme
+  binnames:
+    - cyme
+  visiblename: cyme
+  version: 3.1.0
+  origversion: 3.1.0+dfsg-2
   status: newest
   maintainers:
     - dr@jones.dk
@@ -295,8 +286,8 @@
   binnames:
     - cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2+dfsg-1
+  version: 3.1.0
+  origversion: 3.1.0+dfsg-2
   status: newest
   maintainers:
     - dr@jones.dk
@@ -305,25 +296,7 @@
 - repo: gentoo
   srcname: sys-apps/cyme
   visiblename: sys-apps/cyme
-  version: 3.0.1
-  origversion: null
-  status: legacy
-  summary: List system USB buses and devices; a modern cross-platform `lsusb`
-  maintainers:
-    - mgorny@gentoo.org
-  licenses:
-    - GPL-3+
-    - Apache-2.0
-    - LGPL-2+
-    - MIT
-    - MPL-2.0
-    - Unicode-3.0
-  categories:
-    - sys-apps
-- repo: gentoo
-  srcname: sys-apps/cyme
-  visiblename: sys-apps/cyme
-  version: 3.0.2
+  version: 3.1.0
   origversion: null
   status: newest
   summary: List system USB buses and devices; a modern cross-platform `lsusb`
@@ -341,7 +314,7 @@
 - repo: gentoo
   srcname: sys-apps/cyme
   visiblename: sys-apps/cyme
-  version: 3.0.0
+  version: 3.0.2
   origversion: null
   status: legacy
   summary: List system USB buses and devices; a modern cross-platform `lsusb`
@@ -367,7 +340,7 @@
 - repo: homebrew
   srcname: cyme
   visiblename: cyme
-  version: 3.0.2
+  version: 3.1.0
   origversion: null
   status: newest
   summary: List system USB buses and devices
@@ -384,8 +357,8 @@
   binnames:
     - cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2+dfsg-1
+  version: 3.1.0
+  origversion: 3.1.0+dfsg-1
   status: newest
   maintainers:
     - dr@jones.dk
@@ -430,25 +403,7 @@
 - repo: liguros_develop
   srcname: sys-apps/cyme
   visiblename: sys-apps/cyme
-  version: 3.0.1
-  origversion: null
-  status: legacy
-  summary: List system USB buses and devices; a modern cross-platform `lsusb`
-  maintainers:
-    - mgorny@gentoo.org
-  licenses:
-    - GPL-3+
-    - Apache-2.0
-    - LGPL-2+
-    - MIT
-    - MPL-2.0
-    - Unicode-3.0
-  categories:
-    - sys-apps
-- repo: liguros_develop
-  srcname: sys-apps/cyme
-  visiblename: sys-apps/cyme
-  version: 3.0.2
+  version: 3.1.0
   origversion: null
   status: newest
   summary: List system USB buses and devices; a modern cross-platform `lsusb`
@@ -466,7 +421,7 @@
 - repo: liguros_develop
   srcname: sys-apps/cyme
   visiblename: sys-apps/cyme
-  version: 3.0.0
+  version: 3.0.2
   origversion: null
   status: legacy
   summary: List system USB buses and devices; a modern cross-platform `lsusb`
@@ -486,8 +441,8 @@
   srcname: cyme
   binname: cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2-1
+  version: 3.1.0
+  origversion: 3.1.0-1
   status: newest
   summary: List system USB buses and devices; a lib and modern cross-platform lsusb
   licenses:
@@ -497,8 +452,8 @@
   srcname: cyme
   binname: cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2-1
+  version: 3.1.0
+  origversion: 3.1.0-1
   status: newest
   summary: List system USB buses and devices; a lib and modern cross-platform lsusb
   licenses:
@@ -508,10 +463,32 @@
   srcname: cyme
   binname: cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2-1
+  version: 3.1.0
+  origversion: 3.1.0-1
   status: newest
   summary: List system USB buses and devices; a lib and modern cross-platform lsusb
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_24_05
+  srcname: cyme
+  visiblename: cyme
+  version: 1.6.0
+  origversion: null
+  status: outdated
+  summary: A modern cross-platform lsusb
+  maintainers:
+    - h7x4@nani.wtf
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_24_11
+  srcname: cyme
+  visiblename: cyme
+  version: 1.8.4
+  origversion: null
+  status: outdated
+  summary: Modern cross-platform lsusb
+  maintainers:
+    - h7x4@nani.wtf
   licenses:
     - GPL-3.0-or-later
 - repo: nix_stable_25_05
@@ -552,7 +529,7 @@
   visiblename: cyme
   version: 3.0.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Modern cross-platform lsusb
   maintainers:
     - h7x4@nani.wtf
@@ -563,7 +540,7 @@
   visiblename: cyme
   version: 3.0.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Modern cross-platform lsusb
   maintainers:
     - h7x4@nani.wtf
@@ -627,8 +604,8 @@
   binnames:
     - cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2+dfsg-1
+  version: 3.1.0
+  origversion: 3.1.0+dfsg-1
   status: newest
   maintainers:
     - dr@jones.dk
@@ -638,7 +615,7 @@
   subrepo: main
   binname: cyme
   visiblename: cyme
-  version: 3.0.2
+  version: 3.1.0
   origversion: null
   status: newest
   licenses:
@@ -646,7 +623,7 @@
 - repo: t2
   srcname: cyme
   visiblename: cyme
-  version: 3.0.2
+  version: 3.1.0
   origversion: null
   status: newest
   summary: A modern cross-platform lsusb written in Rust
@@ -714,8 +691,21 @@
   binnames:
     - cyme
   visiblename: cyme
-  version: 3.0.2
-  origversion: 3.0.2+dfsg-1
+  version: 3.1.0
+  origversion: 3.1.0+dfsg-1
+  status: newest
+  maintainers:
+    - dr@jones.dk
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: cyme
+  binnames:
+    - cyme
+  visiblename: cyme
+  version: 3.1.0
+  origversion: 3.1.0+dfsg-2
   status: newest
   maintainers:
     - dr@jones.dk
