@@ -37,7 +37,7 @@ Total: **40,969** lines of code across **57** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,238 · **Forks**: 36 · **Open issues**: 47 · **Contributors**: 16
+- **Stars**: 1,239 · **Forks**: 36 · **Open issues**: 47 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **40,969** lines of code across **57** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 1 | 1 | 0 | 0 | 2 |
-| last60d | 2026-10-27 | 1 | 3 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-27 | 1 | 3 | 1 | 0 | 0 | 25 |
-| last180d | 2026-06-29 | 2 | 10 | 2 | 0 | 1 | 39 |
-| 360d | 2025-12-31 | 8 | 29 | 2 | 5 | 1 | 138 |
-| last720d | 2025-01-05 | 19 | 51 | 2 | 15 | 1 | 333 |
+| 30d | 2026-11-28 | 1 | 1 | 1 | 0 | 0 | 1 |
+| last60d | 2026-10-29 | 1 | 3 | 1 | 0 | 0 | 9 |
+| 90d | 2026-09-29 | 1 | 3 | 1 | 0 | 0 | 25 |
+| last180d | 2026-07-01 | 2 | 6 | 2 | 0 | 1 | 34 |
+| 360d | 2026-01-02 | 8 | 29 | 2 | 5 | 1 | 135 |
+| last720d | 2025-01-07 | 19 | 51 | 2 | 15 | 1 | 333 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for cyme lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:49:42Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:25:04Z._
